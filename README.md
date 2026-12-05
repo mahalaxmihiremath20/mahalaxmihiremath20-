@@ -2,5 +2,5 @@
 <h3 align="center">Student · Learning Python & AI</h3>
 
 <p align="center">
-  <code>while (alive) { learn(); build(); ship(); }</code>
+  if (idea) { build(); } else { coffee(); }
 </p>
