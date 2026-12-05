@@ -1,12 +1,6 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:FFC8DD,50:CDB4DB,100:A2D2FF&text=Mahalaxmi+Hiremath&fontColor=5E4B8B&fontSize=40&fontAlignY=40&desc=ML+%26+Data+Analytics+Explorer&descAlignY=62&descSize=18" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:FFC8DD,50:CDB4DB,100:A2D2FF&text=Mahalaxmi+Hiremath&fontColor=5E4B8B&fontSize=40&fontAlignY=40&desc=ML+and+Data+Analytics+Explorer&descAlignY=62&descSize=18" />
 </p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=B185DB&center=true&vCenter=true&width=500&lines=BE+CSE+student+and+data+explorer;Turning+curiosity+into+code;Learning+one+small+step+at+a+time" />
-</p>
-
----
 
 ### 🌸 About Me
 
