@@ -5,5 +5,5 @@
   Powered by curiosity, debugged by Google
 </p>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2EA043&center=true&vCenter=true&width=500&lines=Hi,+I'm+Mahalaxmi_Hiremath+👋;I+build+YOUR+THING;Open+to+new+opportunities" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2EA043&center=true&vCenter=true&width=500&lines=Hi,+I'm+Mahalaxmi+Hiremath+👋;Currently+studying+and+exploring;Learning+something+new+every+day;Open+to+new+opportunities" alt="Typing animation" />
 </p>
