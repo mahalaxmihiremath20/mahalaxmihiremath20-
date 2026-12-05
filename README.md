@@ -37,6 +37,14 @@
 
 <p align="center">
   <i>Still growing, still learning, and enjoying the process 🌼</i>
+  ### 📊 My Progress
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Mahalaxmi Hiremath&show_icons=true&hide_border=true&bg_color=0D1117&title_color=CDB4DB&icon_color=FFC8DD&text_color=A2D2FF" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=CDB4DB&text_color=A2D2FF" />
+</p>
+
+---
 </p>
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=140&color=0:A2D2FF,50:CDB4DB,100:FFC8DD&text=Thanks+for+visiting&fontColor=5E4B8B&fontSize=26&fontAlignY=65" />
