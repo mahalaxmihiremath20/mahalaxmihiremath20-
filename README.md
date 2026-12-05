@@ -37,7 +37,6 @@
 
 <p align="center">
   <i>Still growing, still learning, and enjoying the process 🌼</i>
-  ### 📊 My Progress
 
 </p>
 <p align="center">
