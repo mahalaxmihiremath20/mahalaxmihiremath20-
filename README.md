@@ -1,39 +1,47 @@
 <h1 align="center">Mahalaxmi Hiremath</h1>
-<p align="center">BE Computer Science (2nd Year) · ML & Data Analytics Explorer</p>
+<p align="center"><code>model.fit(mahalaxmi, epochs=∞)</code></p>
 
-<p align="center"><i>Learning to turn data into something useful.</i></p>
+<p align="center"><i>BE CSE · 2nd year · training on ML & Data Analytics</i></p>
 
 ---
 
-### 👩‍💻 About Me
+### 🧠 Model Card
 
-```python
-mahalaxmi = {
-    "education": "BE in Computer Science, 2nd year",
-    "interests": ["Machine Learning", "Data Analytics"],
-    "learning": ["Python", "SQL", "Git & GitHub"],
-    "next_up": "Building my own ML and data projects",
-    "goal": "Turn what I learn into real, working projects",
-}
+```yaml
+name: Mahalaxmi-v2.0
+architecture: BE Computer Science (2nd year)
+trained_on: [lectures, YouTube tutorials, 2am debugging]
+specialty: [Machine Learning, Data Analytics]
+known_issues: [overthinks small bugs, Googles everything twice]
+inference_fuel: chai ☕
+status: still training, no overfitting on tutorials
 ```
 
-> "Every expert was once a beginner."
+---
+
+### 📉 Training Log
+
+```text
+Epoch 1/∞  - learned Python basics    - confusion: 0.82
+Epoch 2/∞  - met SQL and pandas       - confusion: 0.61
+Epoch 3/∞  - broke Git, fixed Git      - confusion: 0.44
+Epoch 4/∞  - building first ML model   - confusion: loading...
+```
 
 ---
 
-### 🛠️ Tech Stack
+### ⚙️ Toolkit
 
-<p>
-  <img src="https://skillicons.dev/icons?i=py,mysql,html,git,github,pandas,numpy,vscode" />
-</p>
+<img src="https://skillicons.dev/icons?i=py,mysql,git,github,pandas,numpy,vscode" />
 
 ---
 
-### 🚀 Projects
+### 🧪 Experiments (Projects)
 
-Projects are coming soon. I'm planning to build:
+| Experiment | Status |
+|---|---|
+| 📊 Data analysis on a real dataset | 🟡 Planned |
+| 🤖 First ML prediction model | 🟡 Planned |
+| 🌐 Portfolio website | ⚪ Idea |
 
-- 📊 A data analysis project using a real dataset
-- 🤖 A simple machine learning model (like a prediction app)
-
-⭐ Follow along to see them as they happen!
+*Every ❌ error message is just a gradient pointing me toward the answer.*
