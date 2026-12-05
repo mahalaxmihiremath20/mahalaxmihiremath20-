@@ -2,5 +2,5 @@
 <h3 align="center">Student · Learning Python & AI</h3>
 
 <p align="center">
-  if (idea) { build(); } else { coffee(); }
+  Powered by curiosity, debugged by Google
 </p>
