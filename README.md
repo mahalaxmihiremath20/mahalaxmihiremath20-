@@ -1,9 +1,7 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:FFC8DD,50:CDB4DB,100:A2D2FF&text=Mahalaxmi+Hiremath&fontColor=5E4B8B&fontSize=40&fontAlignY=40&desc=ML+and+Data+Analytics+Explorer&descAlignY=62&descSize=18" />
 </p>
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=140&color=0:A2D2FF,50:CDB4DB,100:FFC8DD&text=Thanks+for+visiting&fontColor=5E4B8B&fontSize=26&fontAlignY=65" />
-</p>
+
 
 ### 🌸 About Me
 
@@ -40,7 +38,6 @@
 <p align="center">
   <i>Still growing, still learning, and enjoying the process 🌼</i>
 </p>
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=100&color=0:A2D2FF,50:CDB4DB,100:FFC8DD" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=140&color=0:A2D2FF,50:CDB4DB,100:FFC8DD&text=Thanks+for+visiting&fontColor=5E4B8B&fontSize=26&fontAlignY=65" />
 </p>
