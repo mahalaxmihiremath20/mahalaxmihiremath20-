@@ -1,5 +1,3 @@
-<!-- ========== PART 1: HEADER + TYPING ANIMATION ========== -->
-
 <h1 align="center">Mahalaxmi Hiremath</h1>
 <h3 align="center">Student · Learning & Exploring Tech</h3>
 
@@ -8,32 +6,26 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2EA043&center=true&vCenter=true&width=500&lines=Hi,+I'm+Mahalaxmi+Hiremath+👋;Currently+studying+and+exploring;Learning+something+new+every+day;Open+to+new+opportunities" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2EA043&center=true&vCenter=true&width=500&lines=Hi+there,+I+am+Mahalaxmi;Studying+and+exploring+tech;Learning+one+project+at+a+time;Open+to+new+opportunities" alt="Typing animation" />
 </p>
 
-<!-- ========== PART 2: ABOUT ME + SKILLS ========== -->
-
-<h3 align="center">👩‍💻 About Me</h3>
+<h3 align="center">✨ About Me</h3>
 
 <p align="center">
-  🎓 Currently <b>studying</b><br>
-  🔭 Currently <b>exploring</b> new technologies<br>
-  🌱 Currently <b>learning</b> by building small projects<br>
-  💬 Ask me about: <b>my learning journey</b>
+  🎓 Student by day, curious explorer always<br>
+  🧩 I love turning confusing problems into small wins<br>
+  🌱 Learning by building, breaking, and fixing things<br>
+  🚀 Currently on a mission to become a better developer
 </p>
 
 <h3 align="center">🛠️ Skills</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
-
-<!-- ========== PART 3: STATS + FOOTER ========== -->
 
 <h3 align="center">📊 My GitHub Stats</h3>
 
