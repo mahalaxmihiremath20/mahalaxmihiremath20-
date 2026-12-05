@@ -1,6 +1,6 @@
-<h1 align="center">YOUR NAME</h1>
-<h3 align="center">YOUR ROLE · YOUR SPECIALTY</h3>
+<h1 align="center">Mahalaxmi Hiremath</h1>
+<h3 align="center">Student · Learning Python & AI</h3>
 
 <p align="center">
-  Short one-line about what you build or love doing.
+  Turning coffee into code, one commit at a time ☕
 </p>
